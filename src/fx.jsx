@@ -22,8 +22,8 @@ export function Reveal({ children, delay = 0, y = 32, className = "", as = "div"
   return (
     <M
       className={className}
-      initial={{ opacity: 0, y, filter: "blur(8px)" }}
-      whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+      initial={{ opacity: 0, y }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-10% 0px" }}
       transition={{ duration: 0.9, ease, delay }}
     >
@@ -137,16 +137,17 @@ export function Cursor() {
   }, [fine, reduce, x, y]);
 
   if (!fine || reduce) return null;
-  const size = state.label ? 88 : state.hover ? 56 : 32;
+  // Fixed 88px ring scaled down: transform only, never width/height.
+  const scale = state.label ? 1 : state.hover ? 56 / 88 : 32 / 88;
   return (
     <>
       <m.div
-        className="pointer-events-none fixed left-0 top-0 z-[100] grid place-items-center rounded-full border border-bone/40 mix-blend-difference"
+        className={`pointer-events-none fixed left-0 top-0 z-[100] grid h-[88px] w-[88px] place-items-center rounded-full border-2 border-bone/40 mix-blend-difference transition-colors duration-300 ${state.label ? "bg-bone" : "bg-transparent"}`}
         style={{ x: rx, y: ry, translateX: "-50%", translateY: "-50%" }}
-        animate={{ width: size, height: size, backgroundColor: state.label ? "#efede8" : "rgba(239,237,232,0)" }}
+        animate={{ scale }}
         transition={{ duration: 0.3, ease }}
       >
-        {state.label && <span className="font-mono text-[10px] uppercase tracking-widest text-ink">{state.label}</span>}
+        {state.label && <span className="text-xs font-medium text-ink">{state.label}</span>}
       </m.div>
       <m.div
         className="pointer-events-none fixed left-0 top-0 z-[100] h-1.5 w-1.5 rounded-full bg-accent"

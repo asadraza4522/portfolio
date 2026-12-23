@@ -25,8 +25,9 @@ export default function App() {
       <div aria-hidden className="grain" />
       <ScrollProgress />
       <Cursor />
+      <a href="#main" className="sr-only z-[80] rounded-full bg-bone px-4 py-2 text-sm text-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
       <Nav />
-      <main>
+      <main id="main">
         <Hero ready={ready} />
         <Stats />
         <Marquee />

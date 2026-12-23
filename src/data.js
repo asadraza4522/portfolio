@@ -17,7 +17,7 @@ export const stats = [
   { value: 7, suffix: "+", label: "Years shipping" },
   { value: 15, suffix: "+", label: "Products launched" },
   { value: 7, suffix: "", label: "Companies" },
-  { value: 4, suffix: "", label: "Markets · US UK QA PK" },
+  { value: 4, suffix: "", label: "Markets: US, UK, QA, PK" },
 ];
 
 export const domains = [
@@ -32,7 +32,7 @@ export const experience = [
   {
     company: "Meddela Pvt. Ltd (Fides Technologies)",
     role: "Senior Software Engineer",
-    period: "Aug 2026 — Oct 2026",
+    period: "Aug 2026 – Oct 2026",
     location: "Islamabad, PK",
     points: [
       "Built a security-focused evidence-capture module in React Native + TypeScript around an eight-step creation and submission flow.",
@@ -44,7 +44,7 @@ export const experience = [
   {
     company: "Prime DataQ Health",
     role: "Senior React Native Developer",
-    period: "Aug 2025 — Jul 2026",
+    period: "Aug 2025 – Jul 2026",
     location: "Islamabad, PK",
     points: [
       "Developed and maintained React Native health applications for US-based healthcare clients on iOS and Android.",
@@ -56,7 +56,7 @@ export const experience = [
   {
     company: "DevGate Consultancy",
     role: "Senior Full Stack Developer",
-    period: "Sep 2024 — Jul 2025",
+    period: "Sep 2024 – Jul 2025",
     location: "Rawalpindi, PK",
     points: [
       "Shipped Normie (social networking) and Pencil News (real-time personalised news) on iOS and Android.",
@@ -68,7 +68,7 @@ export const experience = [
   {
     company: "React Global",
     role: "React Native Developer",
-    period: "Jul 2022 — Apr 2024",
+    period: "Jul 2022 – Apr 2024",
     location: "Doha, QA",
     points: [
       "Built REACT, a social-commerce app combining content sharing, chat, shopping and cash rewards.",
@@ -80,7 +80,7 @@ export const experience = [
   {
     company: "Qatar Navigator Technology & Solutions",
     role: "React Native Developer",
-    period: "Jul 2021 — Jul 2022",
+    period: "Jul 2021 – Jul 2022",
     location: "Doha, QA",
     points: [
       "Built Pokfit, a fitness app with a social platform, user challenges and level-based goals.",
@@ -91,7 +91,7 @@ export const experience = [
   {
     company: "14M Tech",
     role: "React Native Developer",
-    period: "Mar 2019 — Jul 2021",
+    period: "Mar 2019 – Jul 2021",
     location: "Islamabad, PK",
     points: [
       "Built RCH Portal, a UK real-estate app for browsing properties, booking viewings and signing contracts.",
@@ -102,7 +102,7 @@ export const experience = [
   {
     company: "Mighty Coders",
     role: "Android Developer",
-    period: "Mar 2018 — May 2019",
+    period: "Mar 2018 – May 2019",
     location: "Rawalpindi, PK",
     points: [
       "Developed Paxi Riders (Pets Taxi) for booking vet appointments and pet rides.",
@@ -116,7 +116,7 @@ export const experience = [
 export const projects = [
   {
     name: "One Line",
-    kind: "Puzzle game · Sukoon Labs",
+    kind: "Puzzle game, Sukoon Labs",
     year: "2026",
     text: "A single-stroke puzzle game: trace every line of a shape without lifting a finger. 1000+ puzzles, daily streaks, Google Play Games achievements, and a brute-force solver test proving every level is solvable.",
     tags: ["React Native", "SVG", "TypeScript"],
@@ -131,7 +131,7 @@ export const projects = [
     year: "2026",
     text: "Drop Fire, Leaf and Water fluffs into a glass jar: matches merge into bigger fluffs and mixed elements fuse into hybrids like Steam, Mud and Ember. Combos, daily rewards, missions and leaderboards.",
     tags: ["Expo", "Skia", "Matter.js", "Firebase"],
-    store: "iOS · Android",
+    store: "iOS and Android",
     shot: "ellementalfluffs",
     hue: 320,
   },
@@ -149,7 +149,7 @@ export const projects = [
     name: "REACT",
     kind: "Social reactive commerce",
     year: "2022–24",
-    text: "Content sharing, community, chat and shopping in one app — users earn “Flippers” for every minute and action and redeem them as cash.",
+    text: "Content sharing, community, chat and shopping in one app: users earn “Flippers” for every minute and action and redeem them as cash.",
     tags: ["React Native", "Chat", "Rewards"],
     link: "https://apps.apple.com/ee/app/react-global/id6445937406",
     store: "App Store",
@@ -178,20 +178,20 @@ export const projects = [
   },
   {
     name: "Secure Capture",
-    kind: "Evidence capture · Meddela",
+    kind: "Evidence capture, Meddela",
     year: "2026",
     text: "An eight-step evidence creation and submission flow with biometric gating, on-device sealing, device attestation and mTLS-secured uploads.",
     tags: ["App Attest", "Play Integrity", "mTLS"],
-    store: "Private · NDA",
+    store: "Private, under NDA",
     hue: 160,
   },
   {
     name: "Normie",
-    kind: "Social networking · DevGate",
+    kind: "Social networking, DevGate",
     year: "2024",
     text: "A social app built around daily mood check-ins, appointments and a live map of places around you, shipped on iOS and Android.",
     tags: ["React Native", "Maps", "Social"],
-    store: "iOS · Android",
+    store: "iOS and Android",
     shot: "normie",
     hue: 20,
   },
@@ -228,16 +228,16 @@ export const projects = [
 ];
 
 export const moreWork = [
-  { name: "Tendeal", kind: "Qatar marketplace & tenders", stack: "React · React Native", link: "https://play.google.com/store/apps/details?id=com.tendeal.app" },
+  { name: "Tendeal", kind: "Qatar marketplace & tenders", stack: "React, React Native", link: "https://play.google.com/store/apps/details?id=com.tendeal.app" },
   { name: "LovFresh", kind: "Local fruit shop app", stack: "React Native", link: "https://play.google.com/store/apps/details?id=com.lovfreshuser" },
-  { name: "Al Kuwaiti Al Awal", kind: "Bilingual shopping app · Kuwait", stack: "React Native" },
+  { name: "Al Kuwaiti Al Awal", kind: "Bilingual shopping app, Kuwait", stack: "React Native" },
   { name: "ESmartBuy", kind: "Bilingual fashion store", stack: "React Native" },
   { name: "Pencil News", kind: "Real-time news", stack: "React Native" },
   { name: "Pokfit", kind: "Fitness + social challenges", stack: "React Native" },
   { name: "RCH Portal", kind: "UK real estate", stack: "React Native" },
-  { name: "E-Maddaras", kind: "EdTech for Faisal Mosque", stack: "Kotlin · Firebase" },
-  { name: "Paxi Riders", kind: "Pet taxi + vet booking", stack: "Kotlin · Java", link: "https://ridepaxi.com/" },
-  { name: "DoneDeal", kind: "Vehicle classifieds", stack: "Kotlin · Swift" },
+  { name: "E-Maddaras", kind: "EdTech for Faisal Mosque", stack: "Kotlin, Firebase" },
+  { name: "Paxi Riders", kind: "Pet taxi + vet booking", stack: "Kotlin, Java", link: "https://ridepaxi.com/" },
+  { name: "DoneDeal", kind: "Vehicle classifieds", stack: "Kotlin, Swift" },
   { name: "ARS", kind: "Restaurant table ordering", stack: "Kotlin" },
   { name: "GreenBot", kind: "Document control", stack: "Kotlin" },
 ];
@@ -260,8 +260,8 @@ export const marquee = [
 ];
 
 export const education = [
-  { school: "PMAS Arid University", degree: "BSc Computer Science", period: "2016 — 2020", note: "GPA 3.52" },
-  { school: "Govt Gordon College", degree: "Intermediate, Computer Science", period: "2014 — 2016" },
+  { school: "PMAS Arid University", degree: "BSc Computer Science", period: "2016 – 2020", note: "GPA 3.52" },
+  { school: "Govt Gordon College", degree: "Intermediate, Computer Science", period: "2014 – 2016" },
 ];
 
 export const languages = ["English", "Urdu", "German"];

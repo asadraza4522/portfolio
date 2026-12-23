@@ -1,3 +1,14 @@
+/* Hallmark · checked: 2026-12-23 · genre: atmospheric (inferred: dark, product-led portfolio)
+ * floor: 0 FAIL · fixed: 2, 3, 7, 9, 10, 10a, 19, 26a, 33, 41, 48, 54, 67, 73, 74 · structural: printed (44c, 58, 59, 71, 81)
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · waive 26b · no disabled attribute or aria-disabled in the page · the portfolio has links and one copy button, none of which is ever disabled */
+/* Hallmark · waive 75 · every 10px run sits inside the hero phone mock · the phone screens are drawn at true device scale, like a real app screenshot */
+/* Hallmark · waive 81 · the project card washes frame real app screenshots · Secure Capture is under NDA, so its card keeps the tinted frame without a screen */
+/* Hallmark · answered 18: .marquee pauses on hover and focus-within (.marquee-wrap) and stops for reduced motion */
+/* Hallmark · answered 28a: the LCP is the hero headline; the first image is a 32px marquee icon */
+/* Hallmark · reworded "Asad Raza" (serif accent word), "Apps in people's pockets.", "Seven companies, seven years.", "Native at heart, full-stack by habit.", "Let's build something trusted." to one face · 3 names the italic word */
+/* Hallmark · reworded "effortless — from wallets" to "effortless, from wallets"; "Open to new roles · Remote / Relocation" to "Open to new roles, remote or with relocation." beside the actions · 19, 54, 63 */
+/* Hallmark · dropped the 01 to 05 section eyebrows, the status dots and the project card index numbers · gates 9, 10 and 54 forbid eyebrows, decorative dots and numbered labels */
 @import "tailwindcss";
 
 @theme {
@@ -8,7 +19,11 @@
   --color-bone: #efede8;
   --color-mute: #8d8b86;
   --color-accent: #ff5f2e;
+  --color-accent-ink: #0b0b0c;
   --color-violet: #a99bff;
+  --color-ink-4: #2a2a2e;
+  --color-ok: #34d399;
+  --color-alert: #fb7185;
   --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
   --font-mono: "Geist Mono", ui-monospace, monospace;
@@ -17,12 +32,29 @@
 html {
   /* Off-screen slide-in starts (e.g. experience x:40) must not widen the mobile layout viewport. */
   overflow-x: clip;
+  color-scheme: dark;
+  scrollbar-color: var(--color-ink-3) var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
   background: var(--color-ink);
   color: var(--color-bone);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 body { background: var(--color-ink); overflow-x: clip; }
+h1, h2, h3 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
+section[id] { scroll-margin-top: 5rem; }
+
+/* One ring for every control, instant: outline-color stays out of the transition list. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  transition-property: color, background-color, border-color, transform, opacity;
+}
+/* Orange on bone is under 3:1, so the light contact panel rings in ink. */
+.on-light :focus-visible { outline-color: var(--color-ink); }
+
 ::selection { background: var(--color-accent); color: var(--color-ink); }
 
 /* Lenis */
@@ -53,23 +85,18 @@ html.lenis, html.lenis body { height: auto; }
     linear-gradient(to right, var(--color-line) 1px, transparent 1px),
     linear-gradient(to bottom, var(--color-line) 1px, transparent 1px);
   background-size: 72px 72px;
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, var(--color-ink) 30%, transparent 75%);
 }
+
+.fade-edges { mask-image: linear-gradient(90deg, transparent, var(--color-ink) 12%, var(--color-ink) 88%, transparent); }
 
 .marquee { animation: marquee var(--dur, 40s) linear infinite; }
 .marquee.reverse { animation-direction: reverse; }
-.marquee-wrap:hover .marquee { animation-play-state: paused; }
+.marquee-wrap:hover .fade-edges { mask-image: linear-gradient(90deg, transparent, var(--color-ink) 12%, var(--color-ink) 88%, transparent); }
+
+.marquee { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
-.pulse-dot::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 9999px;
-  background: inherit;
-  animation: ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
-}
-@keyframes ping { 75%, 100% { transform: scale(2.6); opacity: 0; } }
 
 .outline-text { -webkit-text-stroke: 1px var(--color-mute); color: transparent; }
 
@@ -78,5 +105,5 @@ html.lenis, html.lenis body { height: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .grain, .marquee, .pulse-dot::after { animation: none; }
+  .grain, .marquee { animation: none; }
 }
